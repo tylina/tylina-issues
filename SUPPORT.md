@@ -1,8 +1,8 @@
 # Support / 使用帮助
 
-Use the [question form](https://github.com/tylina/tylina-issues/issues/new?template=question.yml) for public product questions that are not bug reports.
+Use the [question form](https://github.com/tylina/tylina/issues/new?template=question.yml) for public product questions that are not bug reports.
 
-非问题报告的公开使用疑问，请使用[使用问题表单](https://github.com/tylina/tylina-issues/issues/new?template=question.yml)。
+非问题报告的公开使用疑问，请使用[使用问题表单](https://github.com/tylina/tylina/issues/new?template=question.yml)。
 
 Before posting:
 

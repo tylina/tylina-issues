@@ -9,14 +9,14 @@
 <p align="center">
   <a href="https://tylina.github.io/">Website</a> ·
   <a href="https://github.com/tylina/tylina-issues/releases">Downloads</a> ·
-  <a href="https://github.com/tylina/tylina-issues/issues/new/choose">New issue</a>
+  <a href="https://github.com/tylina/tylina/issues/new/choose">New issue</a>
 </p>
 
 <p align="center"><a href="README.zh-CN.md">简体中文</a></p>
 
-This is the public feedback repository for Tylina. Use it for bug reports, feature requests, and product questions.
+This repository preserves earlier Tylina feedback and serves existing release downloads. New bug reports, feature requests, and product questions belong in the [main repository](https://github.com/tylina/tylina/issues).
 
-Tylina is proprietary desktop software. This repository does not contain the Tylina application source code and does not accept pull requests for the application itself.
+Tylina is now open source under MIT. Application source and contributions live at [tylina/tylina](https://github.com/tylina/tylina).
 
 Before filing an issue:
 
@@ -27,8 +27,8 @@ Before filing an issue:
 
 Do not post passwords, access tokens, private documents, unreleased project material, or vulnerability details publicly. For security issues, read the [Security Policy](SECURITY.md) and use GitHub private vulnerability reporting.
 
-- [Report a bug](https://github.com/tylina/tylina-issues/issues/new?template=bug.yml)
-- [Request a feature](https://github.com/tylina/tylina-issues/issues/new?template=feature.yml)
-- [Ask a product question](https://github.com/tylina/tylina-issues/issues/new?template=question.yml)
+- [Report a bug](https://github.com/tylina/tylina/issues/new?template=bug.yml)
+- [Request a feature](https://github.com/tylina/tylina/issues/new?template=feature.yml)
+- [Ask a product question](https://github.com/tylina/tylina/issues/new?template=question.yml)
 
-Copyright © 2026 OrangeX4. All rights reserved.
+Repository-maintained content is [MIT-licensed](LICENSE); user-submitted issue content remains subject to its authors' rights.

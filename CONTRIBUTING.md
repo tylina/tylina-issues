@@ -34,4 +34,4 @@ Describe the writing problem first, then the behavior you want. Explain where it
 
 ## Pull requests
 
-This repository tracks public feedback and its own repository documentation only. The Tylina desktop application source is not hosted here. Pull requests that claim to modify the application cannot be reviewed or merged.
+This repository tracks public feedback and its own repository documentation only. The Tylina desktop application source is not hosted here. Submit application changes and new reports to [tylina/tylina](https://github.com/tylina/tylina).
