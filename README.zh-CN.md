@@ -8,13 +8,15 @@
 
 <p align="center">
   <a href="https://tylina.github.io/">网站</a> ·
-  <a href="https://github.com/tylina/tylina-issues/releases">下载</a> ·
+  <a href="https://github.com/tylina/tylina/releases">下载</a> ·
   <a href="https://github.com/tylina/tylina/issues/new/choose">提交 issue</a>
 </p>
 
 <p align="center"><a href="README.md">English</a></p>
 
 本仓库保留历史反馈以及现有版本的下载入口。新的问题报告、功能建议和使用帮助请移至[主仓库](https://github.com/tylina/tylina/issues)。
+
+新版安装包和校验文件发布在[主仓库 Releases](https://github.com/tylina/tylina/releases)。[历史下载](https://github.com/tylina/tylina-issues/releases)继续保留在本仓库。后续版本说明链接仅用于兼容旧版桌面客户端。
 
 Tylina 已采用 MIT 许可证开源。应用源码和贡献入口位于 [tylina/tylina](https://github.com/tylina/tylina)。
 
