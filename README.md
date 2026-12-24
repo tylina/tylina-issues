@@ -8,13 +8,15 @@
 
 <p align="center">
   <a href="https://tylina.github.io/">Website</a> ·
-  <a href="https://github.com/tylina/tylina-issues/releases">Downloads</a> ·
+  <a href="https://github.com/tylina/tylina/releases">Downloads</a> ·
   <a href="https://github.com/tylina/tylina/issues/new/choose">New issue</a>
 </p>
 
 <p align="center"><a href="README.zh-CN.md">简体中文</a></p>
 
 This repository preserves earlier Tylina feedback and serves existing release downloads. New bug reports, feature requests, and product questions belong in the [main repository](https://github.com/tylina/tylina/issues).
+
+New installers and checksums are published in [main repository Releases](https://github.com/tylina/tylina/releases). [Historical downloads](https://github.com/tylina/tylina-issues/releases) remain available here. Future release-note links retained here are for compatibility with older installed desktop versions.
 
 Tylina is now open source under MIT. Application source and contributions live at [tylina/tylina](https://github.com/tylina/tylina).
 
